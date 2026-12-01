@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="372" viewBox="0 0 720 372" role="img" aria-labelledby="t d">
+  <title id="t">Day-7 retention, week by week: eve vs the 75th percentile of comparable apps</title>
+  <desc id="d">Weekly day-7 retention from January to September 2026, from App Store Connect benchmarks. eve mostly runs between 15% and 31%, peaking at 31.7% in the week of 6 April. The 75th percentile of comparable subscription apps stays flat around 12%. eve is above it in 35 of 37 weeks.</desc>
+  <style>
+    .bg { fill: #FFFFFF; stroke: #E2DEDB; }
+    .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1E1C1B; }
+    .sub, .legend { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #847E7A; }
+    .axis { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #847E7A; }
+    .grid { stroke: #E2DEDB; stroke-width: 1; }
+    .base { stroke: #847E7A; stroke-width: 1; }
+    .line { fill: none; stroke: #D9561C; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+    .ref { fill: none; stroke: #847E7A; stroke-width: 1.5; stroke-dasharray: 5 4; }
+    .dot { fill: #D9561C; stroke: #FFFFFF; stroke-width: 2; }
+    .label { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1E1C1B; }
+    .muted { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #847E7A; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #1C1A19; stroke: #322E2C; }
+      .title, .label { fill: #F2EFEC; }
+      .sub, .legend, .axis, .muted { fill: #8E8782; }
+      .grid { stroke: #322E2C; }
+      .base, .ref { stroke: #8E8782; }
+      .line { stroke: #E0602A; }
+      .dot { fill: #E0602A; stroke: #1C1A19; }
+    }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="719" height="371" rx="14"/>
+  <text class="title" x="24" y="34">Day-7 retention, week by week</text>
+  <text class="sub" x="24" y="54">Share of each week's new users still opening the app 7 days later · App Store Connect, 2026</text>
+  <line class="line" x1="24" x2="42" y1="76" y2="76"/><text class="legend" x="48" y="80">eve</text>
+  <line class="ref" x1="84" x2="102" y1="76" y2="76"/><text class="legend" x="108" y="80">75th percentile of comparable subscription apps (Social Networking)</text>
+  <g transform="translate(40 86)">
+          <line class="grid" x1="44" x2="540" y1="177.14" y2="177.14"/>
+          <line class="grid" x1="44" x2="540" y1="114.29" y2="114.29"/>
+          <line class="grid" x1="44" x2="540" y1="51.43" y2="51.43"/>
+          <line class="base" x1="44" x2="540" y1="240" y2="240"/>
+          <text class="axis" x="36" y="244.0" text-anchor="end">0%</text>
+          <text class="axis" x="36" y="181.14" text-anchor="end">10%</text>
+          <text class="axis" x="36" y="118.29" text-anchor="end">20%</text>
+          <text class="axis" x="36" y="55.43" text-anchor="end">30%</text>
+          <text class="axis" x="44.0" y="260" text-anchor="middle">Jan</text>
+          <text class="axis" x="99.11" y="260" text-anchor="middle">Feb</text>
+          <text class="axis" x="154.22" y="260" text-anchor="middle">Mar</text>
+          <text class="axis" x="223.11" y="260" text-anchor="middle">Apr</text>
+          <text class="axis" x="278.22" y="260" text-anchor="middle">May</text>
+          <text class="axis" x="333.33" y="260" text-anchor="middle">Jun</text>
+          <text class="axis" x="402.22" y="260" text-anchor="middle">Jul</text>
+          <text class="axis" x="457.33" y="260" text-anchor="middle">Aug</text>
+          <text class="axis" x="526.22" y="260" text-anchor="middle">Sep</text>
+          <path class="ref" d="M44.0,166.96 L57.78,166.08 L71.56,166.08 L85.33,168.91 L99.11,169.6 L112.89,168.34 L126.67,170.23 L140.44,167.4 L154.22,165.7 L168.0,167.15 L181.78,165.14 L195.56,166.52 L209.33,166.71 L223.11,164.95 L236.89,163.5 L250.67,164.38 L264.44,164.13 L278.22,166.21 L292.0,164.01 L305.78,166.58 L319.56,165.45 L333.33,165.51 L347.11,165.14 L360.89,164.32 L374.67,167.84 L388.44,165.26 L402.22,164.95 L416.0,165.33 L429.78,168.03 L443.56,165.83 L457.33,166.58 L471.11,164.63 L484.89,168.03 L498.67,164.45 L512.44,163.31 L526.22,165.89 L540.0,164.57"/>
+          <path class="line" d="M44.0,161.3 L57.78,110.07 L71.56,111.96 L85.33,134.46 L99.11,108.06 L112.89,147.03 L126.67,182.3 L140.44,98.51 L154.22,141.44 L168.0,83.67 L181.78,86.31 L195.56,75.0 L209.33,47.34 L223.11,40.99 L236.89,53.75 L250.67,69.03 L264.44,87.82 L278.22,60.67 L292.0,98.57 L305.78,83.74 L319.56,85.25 L333.33,101.15 L347.11,94.17 L360.89,85.18 L374.67,117.24 L388.44,93.35 L402.22,111.14 L416.0,125.54 L429.78,168.47 L443.56,72.8 L457.33,120.76 L471.11,91.28 L484.89,71.92 L498.67,84.11 L512.44,94.11 L526.22,89.46 L540.0,83.36"/>
+          <circle class="dot" cx="223.11" cy="40.99" r="4.5"/>
+          <circle class="dot" cx="540.0" cy="83.36" r="4"/>
+          <text class="label" x="232.11" y="37.99">31.7% in the week of 6 Apr</text>
+          <text class="label" x="550" y="87.36">eve</text>
+          <text class="muted" x="550" y="168.57">Peer 75th pct</text>
+  </g>
+</svg>
